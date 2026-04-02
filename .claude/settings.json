@@ -1,0 +1,22 @@
+{
+  "enabledPlugins": {
+    "goodvibes-workflow@claude-gcode-tools": true,
+    "superpowers@superpowers-marketplace": true,
+    "episodic-memory@superpowers-marketplace": true,
+    "skill-creator@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-gcode-tools": {
+      "source": {
+        "source": "github",
+        "repo": "greglamb/claude-gcode-tools"
+      }
+    },
+    "superpowers-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
+      }
+    }
+  }
+}
